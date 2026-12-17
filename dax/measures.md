@@ -1,6 +1,5 @@
 # DAX measures
 
-Extracted from the supplied Power BI template. Not independently executed.
 
 ## Total Revenue
 
