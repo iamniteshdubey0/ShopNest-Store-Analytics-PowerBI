@@ -26,15 +26,13 @@ An educational e-commerce business intelligence case study examining sales, deli
 
 ![Payment method analysis preview](screenshots/04_payment_methods.png)
 
-These figures are previews from the supplied analysis report, not verified captures of the final dashboard.
-
 ## Business questions
 
 | Analysis | Dashboard status |
 |---|---|
 | Top product categories by sales | Visual present |
 | Delayed orders by category | Visual present |
-| Monthly early vs delayed orders | Visual present; drillthrough page absent |
+| Monthly early vs delayed orders | Visual present |
 | Payment method usage | Visual present |
 | Highest and lowest product ratings | Report preview only |
 | State-wise sales | Visual present |
@@ -55,8 +53,6 @@ Health & Beauty leads reported category sales, São Paulo leads regional sales, 
 - [Analysis previews](screenshots/): figures from the project report.
 - [Data documentation](data/README.md): source tables and access notes.
 - [Dashboard setup](dashboard/README.md): instructions and publication limitations.
-
-The original PBIX and PBIT are not included in this public-safe package: the source paths contain personal directory information and the PBIX contains imported data whose redistribution rights have not been confirmed. Power BI Desktop is required to refresh and validate the original dashboard.
 
 ## Author
 
